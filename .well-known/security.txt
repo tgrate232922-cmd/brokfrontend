@@ -1,0 +1,4 @@
+Contact: mailto:support@scalpchain.com
+Preferred-Languages: en
+Canonical: https://scalpchain.com/.well-known/security.txt
+Policy: https://scalpchain.com/privacy-policy/

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Public marketing and documentation pages only.
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /turnstile/
+
+Sitemap: https://scalpchain.com/sitemap.xml
