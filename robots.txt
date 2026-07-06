@@ -6,4 +6,4 @@ Disallow: /wp-admin/
 Disallow: /wp-includes/
 Disallow: /turnstile/
 
-Sitemap: https://scalpchain.com/sitemap.xml
+Sitemap: https://scalpchaindao.com/sitemap.xml

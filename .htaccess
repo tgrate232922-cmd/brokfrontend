@@ -9,7 +9,8 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Normalize mixed-case host requests to the canonical domain.
+  # Normalize legacy host requests to the canonical domain.
+  RewriteCond %{HTTP_HOST} ^(www\.)?scalpchain\.com$ [NC,OR]
   RewriteCond %{HTTP_HOST} ^ScalpChain\.com$ [NC]
-  RewriteRule ^ https://scalpchain.com%{REQUEST_URI} [R=301,L]
+  RewriteRule ^ https://scalpchaindao.com%{REQUEST_URI} [R=301,L]
 </IfModule>

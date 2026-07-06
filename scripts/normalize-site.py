@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://scalpchain.com"
+SITE = "https://scalpchaindao.com"
 BRAND = "ScalpChain DAO"
 SUFFIX = f" | {BRAND}"
 
@@ -150,11 +150,11 @@ def apply_global_replacements(text: str) -> str:
     replacements = [
         (SPAM_SUFFIX, SUFFIX),
         (SPAM_SUFFIX_ALT, SUFFIX),
-        ("https://ScalpChain.com/\\/", f"{SITE}/"),
-        ("https://ScalpChain.com//", f"{SITE}/"),
-        ("https://ScalpChain.com/", f"{SITE}/"),
-        ("https://Scalpchain.com/", f"{SITE}/"),
-        ("http://ScalpChain.com/", f"{SITE}/"),
+        ("https://scalpchaindao.com/\\/", f"{SITE}/"),
+        ("https://scalpchaindao.com//", f"{SITE}/"),
+        ("https://scalpchaindao.com/", f"{SITE}/"),
+        ("https://scalpchaindao.com/", f"{SITE}/"),
+        ("https://scalpchaindao.com/", f"{SITE}/"),
         ("https://traze.com/", f"{SITE}/"),
         ("http://traze.com/", f"{SITE}/"),
         ("https:\\/\\/ScalpChain.com\\/", f"{SITE}/"),
@@ -169,8 +169,10 @@ def apply_global_replacements(text: str) -> str:
             BRAND,
         ),
         ("Traze-Logo-16X9.png", "favi.png"),
-        ("Team@ScalpChain.com", "support@scalpchain.com"),
-        ("www.ScalpChain.com", "www.scalpchain.com"),
+        ("Team@scalpchaindao.com", "support@scalpchaindao.com"),
+        ("www.scalpchaindao.com", "www.scalpchaindao.com"),
+        ("support@scalpchaindao.com", "support@scalpchaindao.com"),
+        ("scalpchaindao.com", "scalpchaindao.com"),
         ('content="ScalpChain DAO"', f'content="{BRAND}"'),
         ('data-rsssl="1" ', ""),
         ("/lib/themes/traze/", "/lib/themes/scalpchain/"),
@@ -273,7 +275,7 @@ def ensure_home_schema(text: str) -> str:
     if marker in text:
         return text
     schema = f'''\t<script type="application/ld+json" {marker}>
-\t{{"@context":"https://schema.org","@type":"Organization","name":"{BRAND}","url":"{SITE}/","logo":"{SITE}/favi.png","email":"support@scalpchain.com","sameAs":[]}}
+\t{{"@context":"https://schema.org","@type":"Organization","name":"{BRAND}","url":"{SITE}/","logo":"{SITE}/favi.png","email":"support@scalpchaindao.com","sameAs":[]}}
 \t</script>
 '''
     return text.replace("</head>", f"{schema}</head>", 1)
