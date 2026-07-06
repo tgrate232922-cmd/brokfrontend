@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <defs>
+    <filter id="glowBlur" x="-70%" y="-70%" width="240%" height="240%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="160" result="blur"></feGaussianBlur>
+    </filter>
+
+    <!-- Plasma emerald gradient -->
+    <radialGradient id="emeraldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 450) rotate(90) scale(520 740)">
+      <stop offset="0" stop-color="#00ff9c" stop-opacity="0.95"></stop>
+      <stop offset="0.35" stop-color="#1fff72" stop-opacity="0.65"></stop>
+      <stop offset="0.6" stop-color="#00b15a" stop-opacity="0.4"></stop>
+      <stop offset="1" stop-color="#021609" stop-opacity="0"></stop>
+    </radialGradient>
+  </defs>
+
+  <g filter="url(#glowBlur)" style="mix-blend-mode:screen">
+    <ellipse cx="700" cy="450" rx="540" ry="380" fill="url(#emeraldGlow)"></ellipse>
+  </g>
+</svg>

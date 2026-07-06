@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <defs>
+    <filter id="glowBlur" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="140" result="blur"></feGaussianBlur>
+    </filter>
+
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 450) rotate(90) scale(520 720)">
+      <stop offset="0" stop-color="#1975ff" stop-opacity="0.85"></stop>
+      <stop offset="0.45" stop-color="#0b1b3d" stop-opacity="0.55"></stop>
+      <stop offset="1" stop-color="#021629" stop-opacity="0"></stop>
+    </radialGradient>
+
+    <radialGradient id="accentGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 320) rotate(90) scale(260 360)">
+      <stop offset="0" stop-color="#1975ff" stop-opacity="0.9"></stop>
+      <stop offset="0.6" stop-color="#0b1b3d" stop-opacity="0.35"></stop>
+      <stop offset="1" stop-color="#021629" stop-opacity="0"></stop>
+    </radialGradient>
+  </defs>
+
+  <!-- Main glow -->
+  <g filter="url(#glowBlur)" style="mix-blend-mode:screen">
+    <ellipse cx="700" cy="450" rx="520" ry="360" fill="url(#blueGlow)"></ellipse>
+  </g>
+
+  <!-- Accent glow -->
+  <g filter="url(#glowBlur)" style="mix-blend-mode:screen">
+    <ellipse cx="980" cy="320" rx="260" ry="190" fill="url(#accentGlow)"></ellipse>
+  </g>
+</svg>

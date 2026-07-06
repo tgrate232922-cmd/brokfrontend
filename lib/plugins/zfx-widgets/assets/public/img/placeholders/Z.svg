@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="200px"
+	 height="200px" viewBox="0 0 200 200" style="enable-background:new 0 0 200 200;" xml:space="preserve">
+<g id="Z">
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="0" y1="100" x2="200" y2="100">
+		<stop  offset="0" style="stop-color:#CADEA2"/>
+		<stop  offset="0" style="stop-color:#B1AED7"/>
+		<stop  offset="0" style="stop-color:#F05F9B"/>
+		<stop  offset="0" style="stop-color:#D1596E"/>
+		<stop  offset="0.9" style="stop-color:#E89C76"/>
+	</linearGradient>
+	<circle style="fill:url(#SVGID_1_);" cx="100" cy="100" r="100"/>
+	<g>
+		<path style="fill:#FFFFFF;" d="M129.101,137H70.5l30.7-57.1H74.5V63l55,0.1l-30.699,57h30.3V137z"/>
+	</g>
+</g>
+<g id="Layer_1">
+</g>
+</svg>

@@ -1,0 +1,59 @@
+﻿/* ======================================================
+   MINXCHAIN DAO PREMIUM BACKGROUND GLOW
+   ====================================================== */
+
+.elementor-element-MinxChain-partners{
+  position: relative;
+  overflow: hidden;
+  background:#050c1c;
+}
+
+/* Glow container */
+.MinxChain-glow-bg{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+}
+
+/* Glow layers */
+.MinxChain-glow-bg:before,
+.MinxChain-glow-bg:after{
+  content:"";
+  position:absolute;
+  width:900px;
+  height:900px;
+  border-radius:50%;
+  filter: blur(120px);
+  opacity:.55;
+  mix-blend-mode:screen;
+  animation: MinxGlowFloat 18s linear infinite;
+}
+
+/* Main blue glow */
+.MinxChain-glow-bg:before{
+  background: radial-gradient(circle, #1975ff 0%, transparent 60%);
+  top:-200px;
+  left:-200px;
+}
+
+/* Dark blue depth glow */
+.MinxChain-glow-bg:after{
+  background: radial-gradient(circle, #0b1b3d 0%, transparent 60%);
+  bottom:-250px;
+  right:-250px;
+  animation-delay:-9s;
+}
+
+/* Floating animation */
+@keyframes MinxGlowFloat{
+  0%{transform:translate(0,0) scale(1);}
+  50%{transform:translate(120px,-80px) scale(1.15);}
+  100%{transform:translate(0,0) scale(1);}
+}
+
+/* Keeps content above glow */
+.elementor-element-MinxChain-partners > .elementor-container{
+  position:relative;
+  z-index:2;
+}
